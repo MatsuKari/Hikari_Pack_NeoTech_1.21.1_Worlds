@@ -3186,17 +3186,17 @@
     },
     "done": true
   },
-  "vanilla_refresh:player/end_teleport": {
-    "criteria": {
-      "s3": "2026-11-23 20:40:32 -0300"
-    },
-    "done": false
-  },
   "apotheosis:gateways/pinnacle": {
     "criteria": {
       "complete_pinnacle_gate": "2026-11-23 20:30:14 -0300"
     },
     "done": true
+  },
+  "vanilla_refresh:player/end_teleport": {
+    "criteria": {
+      "s3": "2026-11-23 20:40:32 -0300"
+    },
+    "done": false
   },
   "DataVersion": 3955
 }
