@@ -3287,15 +3287,39 @@
     },
     "done": true
   },
+  "minecraft:adventure/walk_on_powder_snow_with_leather_boots": {
+    "criteria": {
+      "walk_on_powder_snow_with_leather_boots": "2026-12-03 15:27:04 -0300"
+    },
+    "done": true
+  },
+  "vanilla_refresh:biome/snowy_mountains": {
+    "criteria": {
+      "requirement": "2026-12-03 15:28:35 -0300"
+    },
+    "done": true
+  },
+  "vanilla_refresh:biome/nether/nether_wastes": {
+    "criteria": {
+      "requirement": "2026-12-03 15:53:52 -0300"
+    },
+    "done": true
+  },
   "apothic_spawners:nearbyents": {
     "criteria": {
       "modifier": "2026-12-03 16:47:16 -0300"
     },
     "done": true
   },
-  "minecraft:adventure/walk_on_powder_snow_with_leather_boots": {
+  "apothic_spawners:spawncount": {
     "criteria": {
-      "walk_on_powder_snow_with_leather_boots": "2026-12-03 15:27:04 -0300"
+      "modifier": "2026-12-03 16:47:16 -0300"
+    },
+    "done": true
+  },
+  "apothic_spawners:playerrange": {
+    "criteria": {
+      "modifier": "2026-12-03 16:47:16 -0300"
     },
     "done": true
   },
@@ -3306,30 +3330,6 @@
       "obsidian_chestplate": "2026-12-03 19:50:45 -0300"
     },
     "done": false
-  },
-  "apothic_spawners:spawncount": {
-    "criteria": {
-      "modifier": "2026-12-03 16:47:16 -0300"
-    },
-    "done": true
-  },
-  "vanilla_refresh:biome/nether/nether_wastes": {
-    "criteria": {
-      "requirement": "2026-12-03 15:53:52 -0300"
-    },
-    "done": true
-  },
-  "apothic_spawners:playerrange": {
-    "criteria": {
-      "modifier": "2026-12-03 16:47:16 -0300"
-    },
-    "done": true
-  },
-  "vanilla_refresh:biome/snowy_mountains": {
-    "criteria": {
-      "requirement": "2026-12-03 15:28:35 -0300"
-    },
-    "done": true
   },
   "DataVersion": 3955
 }

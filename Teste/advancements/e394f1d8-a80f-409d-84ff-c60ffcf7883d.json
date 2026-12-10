@@ -1,0 +1,576 @@
+{
+  "industrialforegoing:dissolution_chamber/brown_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/light_blue_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/infinity_drill": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/green_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/gray_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/black_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/processing_addon_5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/processing_addon_6": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/processing_addon_3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/processing_addon_4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/processing_addon_7": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/processing_addon_8": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipe/magnet_card": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/pink_slime_ingot": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/infinity_hammer": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipe/wireless_pattern_encoding_terminal": {
+    "criteria": {
+      "has_wt": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/industrialforegoing.efficiency_addon_tier_2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipe/wireless_universal_terminal/upgrade_crafting": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipe/wireless_universal_terminal/ce": {
+    "criteria": {
+      "has_wpt": "2026-12-04 13:14:01 -0300",
+      "has_wct": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipe/wireless_universal_terminal/ca": {
+    "criteria": {
+      "has_wit": "2026-12-04 13:14:01 -0300",
+      "has_wct": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/cyan_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cracked_stone_bricks": {
+    "criteria": {
+      "has_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/efficiency_addon_6": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/efficiency_addon_5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/efficiency_addon_8": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/efficiency_addon_7": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipe/wireless_universal_terminal/upgrade_pattern_access": {
+    "criteria": {
+      "has_wit": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/efficiency_addon_4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/efficiency_addon_3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/light_gray_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/supreme_machine_frame": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ars_nouveau:root": {
+    "criteria": {
+      "ars_nouveau:worn_notebook": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipe/wireless_universal_terminal/upgrade_pattern_encoding": {
+    "criteria": {
+      "has_wpt": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_8": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_9": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipe/quantum_bridge_card": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/orange_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/mycelial_reactor": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_6": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_7": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_0": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_1": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "create:root": {
+    "criteria": {
+      "0": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "naturescompass:natures_compass_log": {
+    "criteria": {
+      "has_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/efficiency_addon_tier_1": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/efficiency_addon_tier_2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/advanced_machine_frame": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/pink_slime_ball": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/infinity_nuke": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "naturescompass:natures_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "naturescompass:natures_compass_sapling": {
+    "criteria": {
+      "has_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/speed_addon_tier_2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "mekanism:root": {
+    "criteria": {
+      "automatic": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/speed_addon_tier_1": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/infinity_trident": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/white_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/lime_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/speed_addon_3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/speed_addon_4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/speed_addon_7": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/speed_addon_8": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/speed_addon_5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/speed_addon_6": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/blue_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/xp_bottles": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/magenta_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/purple_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/yellow_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cobweb": {
+    "criteria": {
+      "has_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "explorerscompass:repair_explorers_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/simple_machine_frame": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/infinity_launcher": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/pink_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "naturescompass:repair_natures_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipe/wireless_universal_terminal/ae": {
+    "criteria": {
+      "has_wit": "2026-12-04 13:14:01 -0300",
+      "has_wpt": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/mechanical_dirt": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/industrialforegoing.speed_addon_tier_2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/processing_addon_tier_1": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/processing_addon_tier_2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_11": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/range_addon_tier_10": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/infinity_saw": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/red_laser_lens": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "ae2wtlib:recipe/wireless_pattern_access_terminal": {
+    "criteria": {
+      "has_wt": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "industrialforegoing:dissolution_chamber/industrialforegoing.processing_addon_tier_2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-04 13:14:01 -0300"
+    },
+    "done": true
+  },
+  "occultism:chalks/root": {
+    "criteria": {
+      "always": "2026-12-04 13:14:02 -0300"
+    },
+    "done": true
+  },
+  "neoecoae:eco/root": {
+    "criteria": {
+      "joined": "2026-12-04 13:14:02 -0300"
+    },
+    "done": true
+  },
+  "lootr:root": {
+    "criteria": {
+      "always_true": "2026-12-04 13:14:02 -0300"
+    },
+    "done": true
+  },
+  "occultism:occultism/root": {
+    "criteria": {
+      "occultism_present": "2026-12-04 13:14:02 -0300"
+    },
+    "done": true
+  },
+  "apotheosis:progression/root": {
+    "criteria": {
+      "tick": "2026-12-04 13:14:02 -0300"
+    },
+    "done": true
+  },
+  "DataVersion": 3955
+}
