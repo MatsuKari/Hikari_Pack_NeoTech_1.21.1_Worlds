@@ -3331,5 +3331,29 @@
     },
     "done": false
   },
+  "vanilla_refresh:player/hurt": {
+    "criteria": {
+      "requirement": "2026-12-13 18:33:44 -0300"
+    },
+    "done": true
+  },
+  "vanilla_refresh:biome/taiga": {
+    "criteria": {
+      "requirement": "2026-12-13 20:13:57 -0300"
+    },
+    "done": true
+  },
+  "quark:content/get_all_blossom_saplings": {
+    "criteria": {
+      "blue": "2026-12-13 20:23:18 -0300"
+    },
+    "done": false
+  },
+  "silentgear:overworld_plants": {
+    "criteria": {
+      "flax_seeds": "2026-12-13 20:16:50 -0300"
+    },
+    "done": false
+  },
   "DataVersion": 3955
 }

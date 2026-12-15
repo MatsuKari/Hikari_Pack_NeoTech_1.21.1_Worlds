@@ -910,6 +910,12 @@
     },
     "done": true
   },
+  "constructionstick:iron_stick": {
+    "criteria": {
+      "iron_stick": "2026-12-10 15:11:54 -0300"
+    },
+    "done": true
+  },
   "mekanism:reinforced_alloy": {
     "criteria": {
       "alloy_reinforced": "2026-12-10 15:14:00 -0300"
@@ -922,21 +928,15 @@
     },
     "done": true
   },
-  "constructionstick:iron_stick": {
+  "mekanismgenerators:burn_the_gas": {
     "criteria": {
-      "iron_stick": "2026-12-10 15:11:54 -0300"
+      "gas_burning_generator": "2026-12-10 15:15:43 -0300"
     },
     "done": true
   },
   "mekanism:infusing_efficiency": {
     "criteria": {
       "enriched_material": "2026-12-10 15:31:04 -0300"
-    },
-    "done": true
-  },
-  "mekanismgenerators:burn_the_gas": {
-    "criteria": {
-      "gas_burning_generator": "2026-12-10 15:15:43 -0300"
     },
     "done": true
   },
